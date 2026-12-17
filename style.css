@@ -1,0 +1,40 @@
+
+body {
+    background-color: #101827;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+background-image: url("images/f622ac89c4ef6d4ad8b166077d497bc2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+h1 {
+    color: #38bdf8;
+    font-size: 100px;
+    margin-top: 200px;
+    margin-bottom: 0px;
+
+}
+
+p2 {
+    font-size: 13px;
+}
+
+p {
+    color: lightgrey;
+    font-size: 100px;
+    margin-top: 700px;
+    margin-bottom: 30px;
+}
+
+img {
+    display: block;
+    width: 1500px;
+    margin: 20px auto;
+}
